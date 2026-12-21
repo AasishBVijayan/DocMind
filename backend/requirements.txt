@@ -1,0 +1,22 @@
+
+# FastAPI framework and development server
+fastapi[standard]
+
+# Environment configuration
+pydantic-settings
+
+# Database connectivity
+sqlalchemy
+psycopg[binary]
+pgvector
+alembic
+
+# File uploads
+python-multipart
+
+# Document parsing
+pymupdf
+python-docx
+
+# HTTP communication
+httpx
